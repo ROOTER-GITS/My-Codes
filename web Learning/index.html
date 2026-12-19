@@ -1,0 +1,114 @@
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login Page</title>
+</head>
+<body" dir="rtl">
+
+<form onsubmit="login(event)">
+
+    <h4>نام کاربری:</h4>
+    <input type="text" id="username">
+    <h4>رمز عبور :</h4>
+    <input type="password" id="password">
+    <br><br>
+    <button type="submit">ورود</button>
+
+</form>
+
+<style>
+* {
+    box-sizing: border-box;
+}
+
+body {
+    background: linear-gradient(135deg, #f3e7e9, #e8e6e7);
+    font-family: Arial, sans-serif;
+    font-style: normal;
+    text-align: center;
+    color: #252525;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 0;
+}
+
+form {
+    background: linear-gradient(145deg, #fa3552, #d91e43);
+    border: none;
+    border-radius: 44px;
+    padding: 35px;
+    width: 400px;
+    min-height: 280px;
+    margin: 0 auto;
+
+    box-shadow: 
+        0 15px 35px rgba(217, 30, 67, 0.25),
+        0 5px 12px rgba(0, 0, 0, 0.08);
+
+    transition: 0.3s ease;
+}
+
+form:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 20px 40px rgba(217, 30, 67, 0.3);
+}
+
+input {
+    width: 100%;
+    padding: 12px 15px;
+    margin: 8px 0;
+    border: 2px solid transparent;
+    border-radius: 10px;
+    background-color: #fff;
+    outline: none;
+    font-size: 15px;
+    transition: 0.3s;
+}
+
+input:focus {
+    border-color: #740d28;
+    box-shadow: 0 0 8px rgba(255, 255, 255, 0.5);
+}
+
+button {
+    background: #fff;
+    color: #d91e43;
+    border: none;
+    border-radius: 10px;
+    padding: 12px 30px;
+    margin-top: 15px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+button:hover {
+    background: #252525;
+    color: #fff;
+    transform: scale(1.05);
+}
+
+button:active {
+    transform: scale(0.96);
+}
+</style>
+</body>
+<script>
+function login(event) {
+    event.preventDefault();
+
+    let username = document.getElementById("username").value;
+    let password = document.getElementById("password").value;
+
+    if (username == "" || password == "") {
+        alert("لطفاً همه فیلدها را پر کنید.");
+    } else if(username == "admin" || password == "123") {
+        alert("سلام ادمین خسته )؛");
+    }
+}
+</script>
+</html></code>
